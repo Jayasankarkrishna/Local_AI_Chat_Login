@@ -1,0 +1,15 @@
+:root { color-scheme: dark; }
+.stApp { background: #212121; color: #ececec; }
+[data-testid="stSidebar"] { background: #171717; border-right: 1px solid #303030; }
+[data-testid="stMainBlockContainer"] { max-width: 1000px; padding-top: 2.4rem; padding-bottom: 6rem; }
+[data-testid="stSidebar"] .brand { margin-bottom: 1.5rem; }
+.brand { font-size: 1.35rem; font-weight: 650; letter-spacing: -.04em; color: #f4f4f4; }
+h1 { letter-spacing: -.05em; font-weight: 600 !important; }
+.welcome { font-size: clamp(1.7rem, 4vw, 2.8rem); font-weight: 550; letter-spacing: -.045em; text-align: center; padding: 12vh 0 2rem; }
+[data-testid="stChatMessage"] { background: transparent; padding: 1rem .65rem; border-radius: 16px; }
+[data-testid="stChatInput"] { border-radius: 22px; border: 1px solid #474747; }
+[data-testid="stBottom"] > div { background: #212121; }
+[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 16px; }
+.stButton button, .stFormSubmitButton button { border-radius: 10px; }
+[data-testid="stCaptionContainer"] { color: #aaa; }
+[data-testid="stTextInput"] input { border-radius: 10px; }
